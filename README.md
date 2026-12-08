@@ -8,8 +8,5 @@ so see it
 
 frigjrgj
 THIS is the first proc cject that is there -
-\\\cnckn
-
-
-oiker4
+\\\cnck
 
